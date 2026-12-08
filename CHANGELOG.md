@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 `5f06cf7..a3b9d6d`
+
+- Changed: the README opens with what you can do with the pipeline in plain language (research a market, separate evidence from noise, get a positioning strategy and messaging you can defend), followed by how it works.
+
 ## 2026-10-03 `bb1fc07..86bbba0`
 
 - Added: an optional research stage. The agent chooses questions, searches and pages; `python -m kaizen fetch` saves each page's text verbatim with a hash, and agents cannot write to the corpus.
