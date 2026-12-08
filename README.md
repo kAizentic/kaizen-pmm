@@ -1,5 +1,25 @@
 # kaizen-pmm
 
+Product marketing strategy and messaging written by AI, where every claim can be traced to a real
+source. Give it a market, or the research you already have, and it produces a positioning
+strategy and the messaging to go with it. Nothing moves to the next step until the evidence
+backs it.
+
+## What you can do with it
+
+- **Research a market you don't know yet.** It decides what to look into, gathers the sources, and
+  keeps an untouched copy of every page so any claim can be checked against what the source said.
+- **Separate real evidence from noise.** It pulls the claims that matter, each with the exact quote
+  behind it. A vendor praising itself, a survey answer about what someone "would" do, and two
+  articles copying each other don't count as independent proof.
+- **Get a positioning strategy that commits.** Who the ideal customer is, the problem, where to win,
+  the category and the go-to-market, plus what to rule out and why. The problem and the
+  differentiation have to rest on evidence from at least two independent sources.
+- **Get messaging you can defend.** A narrative, message pillars and messages for each persona, every
+  one with cited proof. No superlatives, and no "proven" or "3x" without real evidence behind it.
+
+## How it works
+
 An agent-run product marketing pipeline. LLM agents do the judgment at each stage (what to research,
 what the evidence shows, what to commit to, how to say it), and deterministic code decides whether
 each artifact may ship. The
